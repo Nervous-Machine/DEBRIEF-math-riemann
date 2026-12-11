@@ -43,6 +43,8 @@ Record quality: full ledger. Opened at tier zero on 2026-11-20. Cycle 1's build 
 | external-2026-11-27-sernau | 2026-11-27 | None | replay | no | admitted |
 | 3 | 2026-11-27 | Nervous Machine (Heidi Bennett; Claude Opus 5.5 as the operating agent) | rerun | yes | confirmed |
 | trace-2026-11-27-compact | 2026-11-27 | Nervous Machine (Heidi Bennett; Claude Opus 5.5 as the operating agent) | trace | yes | mixed |
+| external-2026-11-27-reports | 2026-11-27 | None | replay | no | admitted |
+| external-2026-12-11 | 2026-12-11 | None | replay | no | admitted |
 
 ## Gaps, in the order that would settle things fastest
 
