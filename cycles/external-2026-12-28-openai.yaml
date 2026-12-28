@@ -1,0 +1,50 @@
+kind: replay
+cycle: external-2026-12-28-openai
+dated: '2026-12-28'
+by: null
+provenance:
+  source: 'github.com/openai/math at commit 0364b3e06d1c3b91010358658966a9ae79491f15 (2026-12-26), read 2026-12-28: history.md (16,738 bytes, git blob 13684188e0a38dd9a8992050bc096cd588cbab35), the entry dated December 12, 2026; preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md; and the listing of paper.pdf in that directory (1,280,080 bytes, git blob 6d405a2fb3399f6a47c2b7ce703a712a78b405cd). The paper itself and the Lean files were not read.'
+preregistered:
+  question: Has a second, separate claim of the Riemann Hypothesis been released since this record opened, and what does it change here?
+  rule: status read from the releasing repository's own history and manuscript page, pinned by commit and git blob; compared with what the record already holds; no building, checking or reading of the argument by Nervous Machine
+  predictions: []
+  commit: null
+  before_data: false
+outcome:
+  verdict: admitted
+  numbers:
+    external:
+      public_reactions:
+        - who: OpenAI, releasing work it attributes to an unnamed internal model
+          url: https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/history.md
+          posted: '2026-12-12'
+          what: >-
+            Releases a manuscript, dated 11 December 2026, titled "The extended Riemann hypothesis for Dedekind zeta
+            functions". Its page states the claim: for every number field, each zero of the Dedekind zeta function in
+            the critical strip has real part one half, and the case of the rational numbers gives the Riemann
+            hypothesis. The paper appears in the repository's catalogue of papers with a formalized main result. The
+            same history entry notes that on 7 December 2026 Levent Alpöge announced that he and a colleague had used
+            Claude to obtain results on several of the problems treated in that day's release, sharing formal
+            statements in Lean without proofs, and says OpenAI wanted to share its own approach, which runs through
+            what it calls the Euclidean geometry of tensors.
+          is_a_reading: false
+          note: >-
+            A second claim of the same conclusion by a different party and, by its own account, a different route. It
+            is not a reading of the claim this record covers and says nothing about that archive; it carries no
+            standing here. Two claims of one statement do not check each other: neither the paper nor its Lean
+            development was read or built for this cycle, so whether the Lean statement is Mathlib's
+            RiemannHypothesis, and whether any person has put their name to a reading, is not on this record. The
+            repository says of its own collection that results are at different stages of checking and that
+            unformalized ones could have issues; it withdrew three unrelated manuscripts in October 2026 after a sign
+            error. The claim belongs on the board in its own right; until it has a record, this cycle is where this
+            mission notes that it exists.
+spoken: >
+  Three weeks after the release this record covers, OpenAI published a paper of its own claiming the extended Riemann
+  hypothesis for every number field, with the Riemann hypothesis as the case of the rationals. The work is attributed
+  to an unnamed internal model, and the repository lists it among the papers whose main result has a Lean development.
+  OpenAI's note says it followed an announcement by Alpöge on 7 December and takes a different route. Nothing here was
+  built or read for this entry. A second claim of the same statement is not a check of the first, and it moves nothing
+  on this record: the owed readings are still owed, by a person, under their name.
+finding_ids: []
+gap_ids:
+- EG3
